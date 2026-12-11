@@ -74,7 +74,7 @@
     <quarkus.platform.version>3.40.1.2</quarkus.platform.version>
 
     <!-- Versions PNC -->
-    <version.pnc>4.0.0</version.pnc>
+    <version.pnc>4.0.1</version.pnc>
     <version.pnc-api>4.0.1</version.pnc-api>
     <version.pnc-common>4.0.0</version.pnc-common>
     <version.pnc-client-auth>4.0.0</version.pnc-client-auth>
